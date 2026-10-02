@@ -5,21 +5,35 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>The Night Shelf · A Stephen King Reader’s Journal</title>
   <link rel="stylesheet" href="styles.css">
-  
+  <script src="journal.js" defer></script>
 </head>
 <body id="top">
 <header><div class="masthead wrap">
   <a class="brand" href="#top"><span class="mark" aria-hidden="true"></span>The Night Shelf</a>
-  <nav class="links" aria-label="Journal sections"><a href="#bookshelf">Bookshelf</a></nav>
+  <nav class="links" aria-label="Journal sections"><a href="#feature">Field notes</a><a href="#bookshelf">Bookshelf</a></nav>
 </div></header>
 <main class="wrap">
-  <p class="imprint"><span>An independent Stephen King reader’s journal</span><b>Autumn issue / 2026</b></p>
-  <section class="lead" id="feature" aria-labelledby="cover-title">
-    <p class="label">Opening note · Carrie</p>
-    <h1 id="cover-title">The girl at the <em>edge of the room.</em></h1>
-    <p class="deck">Our first entry goes back to 1974, to a locker room, a prom, and the people who remember being there.</p>
-    <details><summary>Read the opening note</summary><p>On a first read, I hurried through the clippings to get back to Carrie. On a second, they were the pages I lingered over. Everyone has a theory about her once the story is over. How many of them ever spoke to her at school?</p></details>
+  <p class="imprint"><span>An independent Stephen King reader’s journal</span><b>The Maine issue / 2026</b></p>
+  <section id="feature" class="feature" aria-labelledby="cover-title">
+    <div class="lead">
+      <p class="label">Field notes · ’Salem’s Lot</p>
+      <h1 id="cover-title">The house <em>on the hill.</em></h1>
+      <p class="deck">Before the first window goes dark, the Marsten House is already watching. A reader’s walk through Jerusalem’s Lot.</p>
+      
+      <button class="action" id="read-feature" type="button" aria-haspopup="dialog">Read the field notes <span aria-hidden="true">↗</span></button>
+    </div>
+    <figure class="feature-art"><img src="assets/marsten-hill.jpg" width="1440" height="960" alt="An imagined Victorian house above a pine-lined road, beneath a red sun.">
+      <figcaption><span>Plate I · The Marsten House</span><span>Jerusalem’s Lot, ME</span></figcaption>
+    </figure>
   </section>
+  <dialog id="essay" aria-labelledby="essay-title">
+    <p class="label">The Night Shelf · Field notes</p>
+    <h2 id="essay-title">Looking up at the Marsten House</h2>
+    <p>The house is easiest to picture from the road. Down here are mailboxes, kitchen windows, a turn you could take without thinking. Up there is a roofline almost anyone in town could draw from memory. Before we know much about either place, King has shown us who is watching whom.</p>
+    <p>What caught me on a reread was how often my attention wandered away from the hill. An errand or a conversation would pull me back to street level. Then the house would appear again, and I’d wonder what had been happening up there while I was busy with the neighbors.</p>
+    <p>Try marking the first few places where someone looks toward the house. Beside each one, jot down who else is present. That little list makes a surprisingly good portrait of the town.</p>
+    <form method="dialog"><button class="action">Close field notes</button></form>
+  </dialog>
   <section id="bookshelf" aria-labelledby="shelf-title">
     <div class="section-head"><h2 id="shelf-title">The bookshelf</h2><span class="meta" id="result-count" aria-live="polite">3 books</span></div>
     
