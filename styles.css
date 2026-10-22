@@ -74,3 +74,9 @@ dialog::backdrop { background: rgb(26 25 23 / .65); }
 dialog h2 { font-size: clamp(32px,5vw,56px); margin: 20px 0; font-weight: 500; }
 dialog p { color: #423e37; }
 dialog form { margin-top: 22px; }
+
+.tools { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin: -4px 0 18px; }
+.tools button, .save { appearance: none; border: 1px solid var(--rule); background: transparent; padding: 6px 11px; font: bold 12px/1.4 Arial,sans-serif; }
+.tools button[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.tools button:hover, .save:hover { border-color: var(--ink); }
+[hidden] { display: none !important; }
