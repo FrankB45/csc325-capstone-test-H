@@ -80,3 +80,11 @@ dialog form { margin-top: 22px; }
 .tools button[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
 .tools button:hover, .save:hover { border-color: var(--ink); }
 [hidden] { display: none !important; }
+
+.save { margin-top: 12px; }
+.save[aria-pressed="true"] { color: var(--red); border-color: var(--red); }
+.saved { border-top: 1px solid var(--ink); margin-top: 36px; padding-top: 20px; }
+.saved h2 { font-size: 32px; font-weight: 500; margin: 0; }
+.saved li { padding-block: 4px; }
+.saved p { color: var(--muted); }
+.saved li button { margin-left: 12px; padding: 4px; border: 0; background: none; font: 12px Arial,sans-serif; text-decoration: underline; }

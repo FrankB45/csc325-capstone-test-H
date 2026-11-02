@@ -10,7 +10,7 @@
 <body id="top">
 <header><div class="masthead wrap">
   <a class="brand" href="#top"><span class="mark" aria-hidden="true"></span>The Night Shelf</a>
-  <nav class="links" aria-label="Journal sections"><a href="#feature">Field notes</a><a href="#bookshelf">Bookshelf</a></nav>
+  <nav class="links" aria-label="Journal sections"><a href="#feature">Field notes</a><a href="#bookshelf">Bookshelf</a><a href="#reading-list">My list (<span id="saved-count">0</span>)</a></nav>
 </div></header>
 <main class="wrap">
   <p class="imprint"><span>An independent Stephen King reader’s journal</span><b>The Maine issue / 2026</b></p>
@@ -44,7 +44,7 @@
         <h3>Carrie</h3>
         <p>A school gym, a small town, and a girl everyone thinks they know.</p>
         <details><summary>Reader’s note</summary><p>Read the newspaper clippings alongside the school scenes. The town starts writing its version of Carrie before she gets to tell her own.</p></details>
-        
+        <button type="button" class="save" aria-pressed="false">+ Save book</button>
       </article>
       <article class="book" id="salems-lot" data-era="early">
         <img class="plate" src="assets/salems-lot.jpg" alt="" width="504" height="504">
@@ -52,7 +52,7 @@
         <h3>’Salem’s Lot</h3>
         <p>A writer comes home to a town that has learned to look away.</p>
         <details><summary>Reader’s note</summary><p>Watch who passes whom on the road. King spends time on ordinary errands, so a familiar face missing from a doorway starts to matter.</p></details>
-        
+        <button type="button" class="save" aria-pressed="false">+ Save book</button>
       </article>
       <article class="book" id="the-shining" data-era="early">
         <img class="plate" src="assets/the-shining.jpg" alt="" width="504" height="504">
@@ -60,7 +60,7 @@
         <h3>The Shining</h3>
         <p>One family winters over at a hotel with a long memory.</p>
         <details><summary>Reader’s note</summary><p>Follow Danny through the hotel. Distances that look manageable on a floor plan feel quite different when a child has to cross them alone.</p></details>
-        
+        <button type="button" class="save" aria-pressed="false">+ Save book</button>
       </article>
       <article class="book" id="the-gunslinger" data-era="eighties">
         <img class="plate" src="assets/the-gunslinger.jpg" alt="" width="504" height="504">
@@ -68,7 +68,7 @@
         <h3>The Gunslinger</h3>
         <p>A lone traveler follows a man in black across the desert.</p>
         <details><summary>Reader’s note</summary><p>Keep an eye on what Roland walks past. The scale of the desert comes through most clearly in the small things he leaves behind.</p></details>
-        
+        <button type="button" class="save" aria-pressed="false">+ Save book</button>
       </article>
       <article class="book" id="misery" data-era="eighties">
         <img class="plate" src="assets/misery.jpg" alt="" width="504" height="504">
@@ -76,7 +76,7 @@
         <h3>Misery</h3>
         <p>A novelist wakes up in the care of his most devoted reader.</p>
         <details><summary>Reader’s note</summary><p>Notice when Paul speaks as a guest, as a patient, and as an author. Each role lets him ask Annie for something different.</p></details>
-        
+        <button type="button" class="save" aria-pressed="false">+ Save book</button>
       </article>
       <article class="book" id="black-house" data-era="later">
         <img class="plate" src="assets/black-house.jpg" alt="" width="504" height="504">
@@ -84,11 +84,15 @@
         <h3>Black House</h3>
         <p>Jack Sawyer’s quiet Wisconsin retirement begins to unravel.</p>
         <details><summary>Reader’s note</summary><p>King and Peter Straub open with a roaming view of French Landing. Track how long the narration keeps you outside before it lets you enter a room.</p></details>
-        
+        <button type="button" class="save" aria-pressed="false">+ Save book</button>
       </article>
     </div>
   </section>
-  
+  <section id="reading-list" class="saved" aria-labelledby="list-title">
+    <h2 id="list-title">My reading list</h2>
+    <p id="saved-empty" tabindex="-1">Save a book from the shelf to start your list.</p>
+    <ul id="saved-list"></ul>
+  </section>
 </main>
 <footer><div class="wrap footer-inner"><span>The Night Shelf · An unofficial fan journal</span><a href="#top">Back to top ↑</a></div></footer>
 </body>
