@@ -31,20 +31,24 @@ try {
   // Some offline browsers disable storage. The list still works in this tab.
 }
 
+function titleOf(book) {
+  return book.querySelector('h3').textContent;
+}
+
 function renderSaved() {
   savedCount.textContent = String(saved.size);
   emptyMessage.hidden = saved.size > 0;
   savedList.replaceChildren();
   for (const book of books) {
     const button = book.querySelector('.save');
-    const title = book.querySelector('h3').textContent;
+    const title = titleOf(book);
     const selected = saved.has(book.id);
     button.textContent = selected ? '✓ Saved' : '+ Save book';
     button.setAttribute('aria-pressed', String(selected));
     button.setAttribute('aria-label', (selected ? 'Remove ' : 'Save ') + title);
   }
   for (const id of saved) {
-    const title = bookById.get(id).querySelector('h3').textContent;
+    const title = titleOf(bookById.get(id));
     const item = document.createElement('li');
     item.append(title);
     const remove = document.createElement('button');
