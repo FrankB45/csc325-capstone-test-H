@@ -88,3 +88,16 @@ dialog form { margin-top: 22px; }
 .saved li { padding-block: 4px; }
 .saved p { color: var(--muted); }
 .saved li button { margin-left: 12px; padding: 4px; border: 0; background: none; font: 12px Arial,sans-serif; text-decoration: underline; }
+
+.feature { display: grid; grid-template-columns: minmax(0,.92fr) minmax(0,1.2fr); gap: clamp(28px,5vw,80px); align-items: center; margin-block: clamp(26px,3vw,45px) clamp(30px,3vw,45px); }
+.feature .lead { padding: 0 0 16px; }
+.feature h1 { margin-block: 22px 16px; line-height: .94; }
+.feature .feature-art img { height: auto; aspect-ratio: 1.65; object-fit: cover; }
+.byline { margin: 16px 0 22px; color: var(--muted); font: italic 14px/1.5 Georgia,serif; }
+.byline b { font: bold 10px/1.4 var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--red); }
+@media(max-width: 790px) {
+  .feature { grid-template-columns: 1fr; gap: 10px; }
+  .feature h1 { max-width: 15ch; }
+  .feature .feature-art img { max-height: 340px; }
+}
+@media(min-width: 791px) { .feature h1 em { display: block; } }
