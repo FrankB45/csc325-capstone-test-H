@@ -101,3 +101,8 @@ dialog form { margin-top: 22px; }
   .feature .feature-art img { max-height: 340px; }
 }
 @media(min-width: 791px) { .feature h1 em { display: block; } }
+
+.club { display: grid; grid-template-columns: 1fr 1.4fr; gap: 20px; align-items: center; padding: 20px clamp(18px,3vw,36px); margin: 0 0 28px; background: #e8e0cd; border-left: 4px solid var(--red); }
+.club h2 { margin: 5px 0 0; font-size: clamp(26px,3vw,39px); font-weight: 500; }
+.club p { margin: 0; }
+@media (max-width: 650px) { .club { grid-template-columns: 1fr; gap: 12px; } }

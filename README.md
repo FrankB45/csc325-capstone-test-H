@@ -8,7 +8,7 @@ The editorial notes are original fan commentary. The illustrations are original 
 
 ## Git Gallery demo
 
-Select the single route `index.html` and all ten commits, oldest first. Use a fresh browser context and a consistent desktop viewport. The editorial dates in this synthetic history are simulated.
+Select the single route `index.html` and up to ten commits per capture run, oldest first. Revisions 1–10 cover the first issue. Use a fresh browser context and a consistent desktop viewport. The editorial dates in this synthetic history are simulated.
 
 | Revision | Expected change |
 |---|---|
