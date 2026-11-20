@@ -106,3 +106,7 @@ dialog form { margin-top: 22px; }
 .club h2 { margin: 5px 0 0; font-size: clamp(26px,3vw,39px); font-weight: 500; }
 .club p { margin: 0; }
 @media (max-width: 650px) { .club { grid-template-columns: 1fr; gap: 12px; } }
+
+.paths { margin-block: 42px 28px; }
+.paths details { padding: 12px 0; border-bottom: 1px solid var(--rule); }
+.paths p { margin: 6px 0; }
