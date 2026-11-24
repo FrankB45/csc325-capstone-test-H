@@ -114,3 +114,7 @@ dialog form { margin-top: 22px; }
 .dispatch { padding: clamp(20px,3vw,38px); margin-bottom: 24px; background: #dce4dc; border-block: 1px solid #738375; }
 .dispatch h2 { margin: 10px 0; font-size: clamp(30px,4vw,51px); font-weight: 500; }
 .dispatch-copy > p { max-width: 60ch; }
+
+.dispatch { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.35fr); gap: clamp(18px,3vw,44px); align-items: center; }
+.dispatch-art img { display: block; width: 100%; height: auto; aspect-ratio: 1.9; object-fit: cover; }
+@media (max-width: 700px) { .dispatch { grid-template-columns: 1fr; } }
