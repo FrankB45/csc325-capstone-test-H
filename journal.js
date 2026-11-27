@@ -1,5 +1,8 @@
-const essay = document.querySelector('#essay');
-document.querySelector('#read-feature').addEventListener('click', () => essay.showModal());
+for (const opener of document.querySelectorAll('[data-dialog]')) {
+  opener.addEventListener('click', () => {
+    document.getElementById(opener.dataset.dialog).showModal();
+  });
+}
 
 const books = Array.from(document.querySelectorAll('.book'));
 const filters = document.querySelectorAll('.tools button');

@@ -13,19 +13,27 @@
   <nav class="links" aria-label="Journal sections"><a href="#feature">Field notes</a><a href="#bookshelf">Bookshelf</a><a href="#reading-paths">Reading paths</a><a href="#reading-list">My list (<span id="saved-count">0</span>)</a></nav>
 </div></header>
 <main class="wrap">
-  <p class="imprint"><span>An independent Stephen King reader’s journal</span><b>The Maine issue / 2026</b></p>
+  <p class="imprint"><span>An independent Stephen King reader’s journal</span><b>The Wisconsin issue / 2026</b></p>
   <section id="feature" class="feature" aria-labelledby="cover-title">
     <div class="lead">
-      <p class="label">Field notes · ’Salem’s Lot</p>
-      <h1 id="cover-title">The house <em>on the hill.</em></h1>
-      <p class="deck">Before the first window goes dark, the Marsten House is already watching. A reader’s walk through Jerusalem’s Lot.</p>
-      <p class="byline"><b>On the desk</b> &nbsp; ’Salem’s Lot, 1975</p>
-      <button class="action" id="read-feature" type="button" aria-haspopup="dialog">Read the field notes <span aria-hidden="true">↗</span></button>
+      <p class="label">Field notes · Black House</p>
+      <h1 id="cover-title">Over <em>French Landing.</em></h1>
+      <p class="deck">A river bends. A porch light flickers. From high above Wisconsin, we follow the wandering eye that opens <i>Black House</i>.</p>
+      <p class="byline"><b>On the desk</b> &nbsp; Stephen King &amp; Peter Straub, 2001</p>
+      <button class="action" data-dialog="winter-essay" aria-haspopup="dialog" type="button">Read the Wisconsin letter <span aria-hidden="true">↗</span></button>
     </div>
-    <figure class="feature-art"><img src="assets/marsten-hill.jpg" width="1440" height="960" alt="An imagined Victorian house above a pine-lined road, beneath a red sun.">
-      <figcaption><span>Plate I · The Marsten House</span><span>Jerusalem’s Lot, ME</span></figcaption>
+    <figure class="feature-art">
+      <img src="assets/french-landing.jpg" width="1440" height="960" alt="A white bird glides over the river winding through French Landing.">
+      <figcaption><span>Plate II · The river bend</span><span>French Landing, WI</span></figcaption>
     </figure>
   </section>
+  <dialog id="winter-essay" aria-labelledby="winter-title">
+    <p class="label">The Night Shelf · Wisconsin letter</p>
+    <h2 id="winter-title">A town seen in passing</h2>
+    <p>In the opening pages, our view travels without having to ask anyone for a ride. I started sketching a line for every change of direction. By the time the book settled on one person, I had a map of my own wandering attention.</p>
+    <p>Try reading those pages a second time with just one question in mind. When does a window stop being part of the scenery and become a way into someone’s life? My pencil paused over different windows each time.</p>
+    <form method="dialog"><button class="action">Close letter</button></form>
+  </dialog>
   <dialog id="essay" aria-labelledby="essay-title">
     <p class="label">The Night Shelf · Field notes</p>
     <h2 id="essay-title">Looking up at the Marsten House</h2>
@@ -34,16 +42,16 @@
     <p>Try marking the first few places where someone looks toward the house. Beside each one, jot down who else is present. That little list makes a surprisingly good portrait of the town.</p>
     <form method="dialog"><button class="action">Close field notes</button></form>
   </dialog>
-  <section class="dispatch" aria-labelledby="dispatch-title">
+  <section class="dispatch" id="back-issue" aria-labelledby="dispatch-title">
     <figure class="dispatch-art">
-      <img src="assets/french-landing.jpg" alt="An imagined Wisconsin town following a moonlit river into the woods." width="1440" height="960">
-      <figcaption>Plate II · French Landing, Wisconsin</figcaption>
+      <img src="assets/marsten-hill.jpg" width="1440" height="960" alt="The Marsten House pictured above a pine-lined road.">
+      <figcaption>Plate I · Jerusalem’s Lot, Maine</figcaption>
     </figure>
     <div class="dispatch-copy">
-      <p class="label">Correspondence · Black House</p>
-      <h2 id="dispatch-title">Over French Landing</h2>
-      <p>King and Peter Straub give us an unusual seat on the way into town. For once, try keeping your eyes on the windows we pass.</p>
-      <details><summary>Open the Wisconsin letter</summary><p>In the opening pages, our view travels without having to ask anyone for a ride. I started sketching a line for every change of direction. By the time the book settled on one person, I had a map of my own wandering attention.</p></details>
+      <p class="label">Back issue · ’Salem’s Lot</p>
+      <h2 id="dispatch-title">The house on the hill.</h2>
+      <p>Return to the Maine issue for a walk through town beneath the Marsten House.</p>
+      <button class="action" data-dialog="essay" aria-haspopup="dialog" type="button">Read the Maine field notes <span aria-hidden="true">↗</span></button>
     </div>
   </section>
   <aside class="club" aria-labelledby="club-title">
