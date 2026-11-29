@@ -118,3 +118,8 @@ dialog form { margin-top: 22px; }
 .dispatch { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.35fr); gap: clamp(18px,3vw,44px); align-items: center; }
 .dispatch-art img { display: block; width: 100%; height: auto; aspect-ratio: 1.9; object-fit: cover; }
 @media (max-width: 700px) { .dispatch { grid-template-columns: 1fr; } }
+
+.reading-room { display: grid; grid-template-columns: minmax(0,1.1fr) minmax(0,1fr); align-items: start; gap: clamp(22px,4vw,58px); margin-top: 44px; }
+.reading-room .dispatch { grid-template-columns: 1fr; margin-bottom: 0; }
+.reading-room .paths { margin: 0; }
+@media (max-width: 790px) { .reading-room { grid-template-columns: 1fr; } }
