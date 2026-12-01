@@ -123,3 +123,20 @@ dialog form { margin-top: 22px; }
 .reading-room .dispatch { grid-template-columns: 1fr; margin-bottom: 0; }
 .reading-room .paths { margin: 0; }
 @media (max-width: 790px) { .reading-room { grid-template-columns: 1fr; } }
+
+@media print {
+  body { background: white; color: black; font-size: 11pt; }
+  .wrap { width: 100%; }
+  .links, .action, .tools, .save, .saved button, .footer-inner a { display: none; }
+  .masthead { min-height: auto; padding-bottom: 8pt; }
+  .feature, .books, .reading-room { display: block; }
+  .feature h1 { font-size: 32pt; }
+  .feature .feature-art img { width: 56%; }
+  .book, .dispatch, .club, .paths details { break-inside: avoid; }
+  .book { min-height: 58pt; margin-bottom: 8pt; }
+  .book .plate { float: left; width: 72pt; margin-right: 12pt; }
+  .book::after { content: ""; display: block; clear: both; }
+  .reading-room .dispatch { display: block; }
+  .dispatch-art { max-width: 160pt; }
+  .paths { margin-top: 14pt; }
+}
