@@ -140,3 +140,7 @@ dialog form { margin-top: 22px; }
   .dispatch-art { max-width: 160pt; }
   .paths { margin-top: 14pt; }
 }
+
+.find-book { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; font: bold 13px Arial,sans-serif; }
+.find-book input { max-width: 100%; padding: 8px 12px; border: 1px solid var(--rule); background: transparent; color: var(--ink); font: 15px Georgia,serif; }
+@media print { .find-book { display: none; } }

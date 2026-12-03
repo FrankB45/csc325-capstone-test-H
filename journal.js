@@ -7,19 +7,37 @@ for (const opener of document.querySelectorAll('[data-dialog]')) {
 const books = Array.from(document.querySelectorAll('.book'));
 const filters = document.querySelectorAll('.tools button');
 const resultCount = document.querySelector('#result-count');
+const search = document.querySelector('#book-search');
+const noResults = document.querySelector('#no-results');
+let activeEra = 'all';
+
+function normalizeTitle(value) {
+  return value.toLowerCase().replace(/[’']/g, '').trim();
+}
+
+function updateCatalog() {
+  const phrase = normalizeTitle(search.value);
+  let visible = 0;
+  for (const book of books) {
+    const matchesEra = activeEra === 'all' || book.dataset.era === activeEra;
+    book.hidden = !(matchesEra && normalizeTitle(titleOf(book)).includes(phrase));
+    if (!book.hidden) visible++;
+  }
+  resultCount.textContent = visible === 1 ? '1 book' : visible + ' books';
+  noResults.hidden = visible > 0;
+}
+
 for (const filter of filters) {
   filter.addEventListener('click', () => {
+    activeEra = filter.dataset.era;
     for (const option of filters) {
       option.setAttribute('aria-pressed', String(option === filter));
     }
-    const era = filter.dataset.era;
-    for (const book of books) {
-      book.hidden = era !== 'all' && book.dataset.era !== era;
-    }
-    const visible = books.filter(book => !book.hidden).length;
-    resultCount.textContent = visible === 1 ? '1 book' : visible + ' books';
+    updateCatalog();
   });
 }
+search.addEventListener('input', updateCatalog);
+updateCatalog();
 
 const storageKey = 'night-shelf:reading-list:v1';
 const bookById = new Map(books.map(book => [book.id, book]));
