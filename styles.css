@@ -148,3 +148,20 @@ dialog form { margin-top: 22px; }
 .prompts { display: grid; gap: 6px; }
 .prompts details { border-bottom: 1px solid var(--rule); padding: 5px 0; }
 .prompts details[open] { padding-bottom: 12px; }
+
+.winter-cover { background: #15282a; color: #fbf5df; padding: clamp(18px,3vw,38px); gap: clamp(18px,3vw,42px); border-top: 4px solid #8eaf9f; }
+.winter-cover .label, .winter-cover .byline b, .winter-cover h1 em { color: #c1dbbc; }
+.winter-cover .label::before { background: #c1dbbc; }
+.winter-cover .deck, .winter-cover .byline, .winter-cover figcaption { color: #e6e3d3; }
+.winter-cover .action { background: #f7edce; color: #192a28; border-color: #f7edce; }
+.winter-cover .action:hover { background: #c1dbbc; }
+.winter-cover :focus-visible { outline-color: #fff; }
+@media (min-width: 791px) {
+  .winter-cover { grid-template-columns: minmax(0,1.2fr) minmax(0,1fr); }
+  .winter-cover .feature-art { grid-column: 1; grid-row: 1; }
+  .winter-cover .lead { grid-column: 2; grid-row: 1; }
+}
+@media print {
+  .winter-cover { color: black; background: white; border: 1px solid black; }
+  .winter-cover :is(.label,.byline,.byline b,.deck,figcaption,h1 em) { color: black; }
+}
